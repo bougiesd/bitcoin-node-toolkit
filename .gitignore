@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.dat
+*.log
+.DS_Store
+sha256_benchmark
